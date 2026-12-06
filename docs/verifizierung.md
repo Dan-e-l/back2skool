@@ -38,6 +38,8 @@ Jede Annahme stammt aus der Marktanalyse. In Spalte «Frage» steht, wo sie im F
 
 ## A. Fragebogen (vor dem Gespräch ausfüllen)
 
+Zum Verschicken: [Fragebogen als Word-Datei](fragebogen-lehrperson-mittelstufe.docx) (Du-Form, mit kurzem Begleittext und einer zusätzlichen offenen Frage am Schluss).
+
 Bitte kurz beantworten. Stichworte genügen. Falls eine Frage nicht passt, einfach «weiss nicht» schreiben.
 
 **A1. Klasse**
