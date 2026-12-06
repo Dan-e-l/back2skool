@@ -6,12 +6,14 @@ Lernhilfe für Primarschüler, Start im Kanton Zürich. Das Projekt ist in der A
 
 | Dokument | Inhalt |
 |---|---|
+| [Teil 1: Verifizierung mit einer Lehrperson](docs/verifizierung.md) | Annahmen aus der Marktanalyse im Gespräch mit einem Pädagogen (Mittelstufe, öffentliche Schule) prüfen: Fragebogen, Gesprächsleitfaden, Auswertung |
 | [Marktanalyse](docs/marktanalyse.md) | Wettbewerbsvergleich: Schul-Systeme, Lern-Apps, KI-Tutoren, Gymivorbereitung |
 | [Vertiefung Übertritts-Begleiter](docs/uebertrittsbegleiter.md) | Aufnahmeprüfung Langgymnasium: Nachfrage, direkte Wettbewerber, Marktgrösse |
 | [Problemstellungen](docs/problemstellungen.md) | Sammlung der Probleme aus Gesprächen mit Lehrpersonen und Eltern, mit Vorlage |
 
 ## Nächste Schritte
 
+0. **Annahmen mit einer Lehrperson verifizieren (Teil 1).** Fragebogen vorab, danach Gespräch, Ergebnisse in [Verifizierung](docs/verifizierung.md) festhalten und die Marktanalyse wo nötig korrigieren.
 1. **Marktanalyse festigen.** Die zweite Fassung deckt Lehrmittel, Nachhilfe, Sek-Übertritt, Schulangebote, allgemeine KI und andere Kantone ab. Noch offen:
    - Anton direkt prüfen (Preise in CHF, Funktionen für Eltern)
    - Schülerzahlen der anderen Deutschschweizer Kantone
