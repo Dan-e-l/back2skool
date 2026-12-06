@@ -12,14 +12,11 @@ Lernhilfe für Primarschüler, Start im Kanton Zürich. Das Projekt ist in der A
 
 ## Nächste Schritte
 
-1. **Marktanalyse festigen.** Offene Lücken schliessen:
-   - Lehrmittel im Kanton Zürich und digitale Angebote der Verlage, inklusive Urheberrecht
-   - Nachhilfe durch Personen (Vermittler, Institute, Studierende)
-   - Angebote der Schulen (Hausaufgabenhilfe, Förderunterricht)
-   - Übertritt in die Sekundarschule für Kinder ohne Gymiprüfung
-   - Allgemeine KI (ChatGPT und ähnliche) als Ersatz, genutzt durch Eltern
-   - Andere Kantone
-   - Evulpo und Anton direkt prüfen
+1. **Marktanalyse festigen.** Die zweite Fassung deckt Lehrmittel, Nachhilfe, Sek-Übertritt, Schulangebote, allgemeine KI und andere Kantone ab. Noch offen:
+   - Anton direkt prüfen (Preise in CHF, Funktionen für Eltern)
+   - Schülerzahlen der anderen Deutschschweizer Kantone
+   - KI-Nutzung im Primarschulalter (MIKE-Studie, Frühjahr 2027)
+   - Rechtliche Abklärung zu Lehrmittel-Bezug, falls relevant
 2. **Problemstellungen erfassen.** Gespräche mit befreundeten Lehrpersonen und Eltern in [Problemstellungen](docs/problemstellungen.md) festhalten.
 3. **Jede Problemstellung gegen den Markt prüfen.** Gibt es schon eine Lösung, ist sie bekannt, warum wird sie nicht genutzt?
 4. **Bestehende Angebote selbst testen** (GoGymi, ZAPready, Evulpo, Anton).

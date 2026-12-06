@@ -1,6 +1,6 @@
 # Marktanalyse: Lernhilfe für Primarschüler im Kanton Zürich
 
-Stand: 6. Dezember 2026 · Umfang: Wettbewerbsvergleich · Status: erste Fassung
+Stand: 6. Dezember 2026 · Umfang: Wettbewerbsvergleich · Status: zweite Fassung (ergänzt um Classtime, Lehrmittel, Nachhilfe, Sek-Übertritt, Schulangebote, allgemeine KI, andere Kantone)
 
 ## Projektrahmen
 
@@ -16,7 +16,7 @@ Stand: 6. Dezember 2026 · Umfang: Wettbewerbsvergleich · Status: erste Fassung
 2. **Die Schul-Systeme verkaufen nicht an Eltern.** Lernlupe, Stellwerk und Mindsteps laufen über Schullizenzen für rund CHF 28 bis 40 pro Kind und Jahr. Mindsteps schliesst Privatpersonen ausdrücklich aus.
 3. **Classtime ist ein Werkzeug für Lehrpersonen, kein Lernangebot für zu Hause.** Lehrpersonen erstellen damit Lernkontrollen und Prüfungen. Es konkurriert um Schulbudget und Aufmerksamkeit der Lehrpersonen, nicht um Eltern.
 4. **Eltern greifen heute zu Angeboten ohne Lehrplan 21.** Anton ist gratis und hat laut Educa über 600'000 Nutzer in der Schweiz, folgt aber dem deutschen Lehrplan. Dasselbe gilt für Sofatutor und Schlaukopf.
-5. **Der nächste direkte Konkurrent ist Evulpo aus Zürich.** Lehrplan 21, KI-Tutor, Abo für Eltern ab CHF 9.99 pro Monat, CHF 8,8 Mio. Finanzierung (2025). Es beginnt aber erst in der 3. Klasse.
+5. **Evulpo aus Zürich ist der nächste Konkurrent für zu Hause, zielt aber zunehmend auf Sekundarschulen.** Lehrplan 21, Familien-Abo für CHF 149.88 pro Jahr, CHF 8,8 Mio. Finanzierung (2025). Es beginnt in der 3. Klasse, und der KI-Tutor wird auf den aktuellen Seiten nicht mehr beworben.
 6. **Die höchste Zahlungsbereitschaft liegt bei der Gymivorbereitung.** Rund 29 % der Sechstklässler treten zur Aufnahmeprüfung ans Langgymnasium an. Kurse vor Ort kosten CHF 1'900 bis 3'700, Online-Trainings CHF 47 bis 390.
 
 ## Der Markt in Zahlen
@@ -92,8 +92,8 @@ Legende: **ja** = belegt · **teils** = eingeschränkt oder widersprüchliche Qu
 
 | Anbieter | Stufe | Fächer | LP 21 | Wer kauft | Preis | Adaptiv | Spiel | Eltern-Sicht | KI-Tutor | Gymi |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Anton | 1.–13. Kl. | D, M, E, Sachkunde | teils (umstritten) | gratis, Eltern, Schule | gratis, Plus CHF 20 / Jahr pro Familie | offen | ja | teils (Berichte) | offen | nein |
-| Evulpo | ab 3. Kl. | alle | ja | Eltern, Schule | CHF 9.99–18.32 / Monat | offen | offen | offen | ja | offen |
+| Anton | 1.–13. Kl. | D, M, E, Sachkunde | nein belegt (deutsche Lehrpläne) | gratis, Eltern, Schule | gratis; Plus ca. CHF 20 / Jahr pro Familie; Schule CHF 300–800 pro Schulhaus | offen | ja | teils (über Gruppe) | offen | nein |
+| Evulpo | ab 3. Kl. | v. a. M, D, F, E | ja | Eltern, Schule | CHF 149.88 / Jahr, Basis gratis (ca. 5 Min. pro Tag) | teils (drei Niveaus) | offen | ja (Eltern-Übersicht) | teils (2024 lanciert, aktuell nicht beworben) | nein |
 | Sofatutor | 1.–13. Kl. | alle | nein | Eltern | CHF 11.99–39.99 / Monat | offen | teils | offen | offen | nein |
 | Schlaukopf | 1.–6. Kl. | D, M, NMG | nein | gratis mit Werbung | gratis, Premium ca. EUR 24 / Jahr | offen | offen | offen | offen | nein |
 | Bettermarks | ab 4. Kl. | Mathe | offen | Schule | EUR 10 / Jahr | ja | offen | offen | offen | nein |
@@ -117,7 +117,7 @@ Legende: **ja** = belegt · **teils** = eingeschränkt oder widersprüchliche Qu
 | Anton Plus | Eltern (pro Familie) | 20 |
 | Mindsteps | Schule | 28 |
 | Lernlupe | Schule | 30 |
-| Evulpo | Eltern | 120–220 |
+| Evulpo | Eltern | 150 |
 | Sofatutor | Eltern | 144–480 |
 | Gymi-Training online | Eltern | 47–390 pro Vorbereitung |
 | Gymikurs vor Ort | Eltern | 1'900–3'700 pro Kurs |
@@ -128,7 +128,7 @@ Zwischen der Schullizenz für CHF 30 und dem Gymikurs für CHF 3'000 liegt der F
 
 - **1. und 2. Klasse nach Lehrplan 21.** Für die Jüngsten gibt es mit Lehrplan-Bezug nur lehrmittelgebundene Trainings der Verlage. Evulpo, Lernlupe und Mindsteps beginnen alle in der 3. Klasse.
 - **Eltern als Zielgruppe.** Ausserhalb der Gymivorbereitung fand sich bei keinem Anbieter ein belegtes Eltern-Dashboard. Die Schul-Systeme und Classtime halten Eltern aussen vor.
-- **KI-Tutor für unter 13-Jährige.** ChatGPT und Gemini sind erst ab 13 zugelassen, Khanmigo ist für Familien nur in den USA buchbar. Mit Lehrplan-Bezug bleiben Evulpo und tutor.new.
+- **KI-Tutor für unter 13-Jährige.** ChatGPT und Gemini sind erst ab 13 zugelassen, Khanmigo ist für Familien nur in den USA buchbar. Mit Lehrplan-Bezug bleibt tutor.new; Evulpo hat 2024 einen KI-Tutor lanciert, bewirbt ihn aktuell aber nicht mehr. Für Primarschüler stellt weder der Kanton noch die Stadt Zürich ein KI-Angebot bereit.
 - **Übertritt als Gesamtpaket.** Nachtrag: Diese Lücke ist weitgehend geschlossen. GoGymi, ZAPready und Zielnote bieten bereits KI-Hilfe, Spielelemente und Elternberichte, siehe [Vertiefung Übertritts-Begleiter](uebertrittsbegleiter.md). Die Änderungen der Prüfungsanforderungen ab 2027 sind laut Bildungsrat geringfügig.
 
 ## Wer soll bezahlen? Erste Einschätzung
@@ -150,26 +150,107 @@ Zwischen der Schullizenz für CHF 30 und dem Gymikurs für CHF 3'000 liegt der F
 
 ## Risiken
 
-- **Evulpo** hat Kapital, Inhalte nach Lehrplan 21 und einen KI-Tutor. Eine Ausweitung auf die 1. und 2. Klasse oder auf Gymivorbereitung ist jederzeit möglich.
+- **Evulpo** hat Kapital und Inhalte nach Lehrplan 21, die bereits den Zürcher Lehrmitteln zugeordnet sind. Eine Ausweitung auf die 1. und 2. Klasse ist möglich; aktuell richtet es sich aber stärker an Sekundarschulen.
+- **Allgemeine KI** wird von Eltern und älteren Kindern zunehmend selbst zum Lernen genutzt und kostet sie nichts extra.
+- **Lehrmittel-Rechte:** Der Lehrmittelverlag Zürich untersagt die Vervielfältigung und das Einspeisen seiner Lehrmittel in KI-Systeme. Ein Angebot «passend zum Lehrmittel» braucht eigene Aufgaben und eine rechtliche Abklärung.
 - **Anton** setzt den Preisanker für allgemeines Üben bei null.
 - **KI und Kinder:** Falsche Erklärungen eines Tutors sind bei Primarschülern heikler als bei Älteren. Datenschutz und Einwilligung der Eltern müssen von Anfang an sauber sein.
 - **Inhalte:** Lehrplan-konforme, geprüfte Aufgaben sind der teure Teil. Mindsteps hat dafür Jahre und ein Universitätsinstitut gebraucht.
+
+## Lehrmittel und Angebote der Verlage
+
+Im Kanton Zürich bestimmt der Bildungsrat die Lehrmittel. Für das Schuljahr 2026/27 gilt:
+
+| Fach | Obligatorisch in der 1. bis 6. Klasse | Digital dazu |
+|---|---|---|
+| Mathematik | «Mathematik 1–6 Primarstufe» (LMVZ) | «Filme und Fertigkeiten 1–6» und «Mathematen 3–6», beide nicht obligatorisch |
+| Deutsch | «Deutsch Eins» bis «Deutsch Sechs» (LMVZ) | «Lernplattform Deutsch Eins bis Sechs», obligatorisch |
+
+- In Mathematik und Deutsch gibt es keine Alternative. Klett und Schulverlag plus sind in diesen Fächern im Kanton Zürich keine Pflichtlehrmittel.
+- **Eltern können die digitalen Teile privat kaufen:** Filme und Fertigkeiten CHF 9.80, Mathematen CHF 6.80, Lernplattform Deutsch CHF 6.80, jeweils für 12 Monate. Für Schulen ist «Filme und Fertigkeiten» gratis.
+- Das ist ein Beispiel für die Beobachtung, dass günstige Hilfen existieren, aber kaum bekannt sind.
+- **Urheberrecht:** Die Geschäftsbedingungen des LMVZ untersagen die Vervielfältigung, die kommerzielle Verbreitung und ausdrücklich das Einspeisen der Lehrmittel in KI-Systeme. Ideen und Methoden sind nach Schweizer Recht nicht geschützt, die konkrete Ausformulierung schon. Ob Dritte eigene Aufgaben entlang der Kapitelstruktur anbieten dürfen, ist nicht geklärt und müsste eine Fachperson beurteilen.
+- Evulpo zeigt auf seiner Schulseite Arbeitsblätter mit der Zuordnung «LMVZ Mathematik 1, Kapitel 4». Die Zuordnung eigener Inhalte zu Lehrmittel-Kapiteln wird also bereits praktiziert.
+
+Quellen: [Bildungsratsbeschluss 2025/17](https://www.zh.ch/de/bildungsdirektion/generalsekretariat-der-bildungsdirektion/bildungsrat/suche-bildungsratsbeschluesse/2025-brb-17.html), [Lehrmittelverzeichnis 2026/27](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/bildung/informationen-fuer-schulen/informationen-fuer-die-volksschule/unterricht/lehrmittel/lehrmittelverzeichnis_2026_27_ua.pdf), [LMVZ-Shop Mathematik](https://shop.lmvz.ch/de/katalog/primarschule/lehrmittel/mathematik/), [LMVZ-Geschäftsbedingungen](https://www.lmvz.ch/geschaftsbedingungen/allgemeine-geschaftsbedingungen-und-lizenzbedingungen), [evulpo für Schulen](https://evulpo.com/de-ch).
+
+## Nachhilfe durch Personen
+
+| Anbieter oder Kanal | Preis pro Stunde | Stand |
+|---|---|---|
+| Tutor24 (Vermittlung) | ab CHF 20, Primar in Zürich meist CHF 30–35 | Suchtreffer |
+| Superprof (Marktplatz) | ca. EUR 21–60 | Suchtreffer |
+| Inserate (tutti.ch) | CHF 30–40, einzelne bis 80 | Suchtreffer |
+| Lerninstitute | CHF 50–120 pro Lektion | Suchtreffer, teils alt |
+| Durchschnitt Schweiz (Blick, Datum unklar) | CHF 33 | Suchtreffer |
+
+- Mathematik ist laut Blick-Report klar das häufigste Nachhilfefach.
+- Eine aktuelle Quote für die Primarstufe fehlt. Die neuesten Schweizer Studien sind von 2012/2013 (SKBF, SNF) und betreffen vor allem die Sekundarstufe.
+- Für die Marktanalyse heisst das: Eine Stunde Nachhilfe kostet so viel wie ein Monat Online-Training. Der Vergleichspreis für eine digitale Lernhilfe ist nicht die Schullizenz, sondern die Nachhilfestunde.
+
+## Übertritt in die Sekundarschule (ohne Gymiprüfung)
+
+- Es gibt keine Prüfung. Lehrperson, Schulleitung und Eltern entscheiden gemeinsam aufgrund einer Gesamtbeurteilung: Schulleistungen, Arbeits-, Lern- und Sozialverhalten, Entwicklungsstand. Einen festen Notenschnitt gibt es nicht.
+- Ablauf in der 6. Klasse: Standortgespräch Mitte Februar, Empfehlung bis Ende März, Entscheid bis Ende April.
+- Verteilung in der 1. Sek-Klasse (öffentliche Schulen, 2025): Sek A 7'661, Sek B 4'115, Sek C 752, Langgymnasium 2'411. Das sind rund 51 % A, 28 % B, 5 % C und 16 % Langgymnasium (eigene Rechnung).
+- Kommerzielle Angebote oder Medienberichte zum Druck bei der Einstufung A/B/C fand ich nicht. Der sichtbare Druck und die Zahlungsbereitschaft liegen bei der Gymiprüfung.
+
+Quellen: [Elternbroschüre Volksschulamt](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/bildung/schulen/volksschule/primarschule/von_der_primarschule_in_die_sekundarschule_ua.pdf), [Die Schulen im Kanton Zürich 2025/26](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/bildung/bildungssystem/zahlen/berichte/die_schulen_im_kanton_zuerich_2025_2026.pdf).
+
+## Was die Schulen selbst anbieten
+
+- **Aufgabenhilfe:** Schulen können kostenlos betreute Aufgabenstunden anbieten, müssen aber nicht.
+- **Schulische Nachhilfe:** Anrecht nur bei vorübergehender Benachteiligung, etwa nach Zuzug oder längerer Krankheit.
+- **Tagesschule Stadt Zürich:** Umstellung bis 2030, betreute Aufgabenstunden sind fester Bestandteil. Aufgaben sollen in der Regel in der Schule erledigt werden. Das verkleinert den Bedarf an Hausaufgabenhilfe zu Hause.
+- **Gratis-Gymivorbereitung:** In der Stadt Zürich zwei Wochenlektionen ab den Herbstferien der 6. Klasse (Stand 2011, aktuelle Gültigkeit nicht geprüft), in Winterthur 60 Minuten über 15 Wochen. Ob Gemeinden heute dazu verpflichtet sind, ist offen.
+
+Quelle: [Kanton Zürich, ergänzende Unterrichtsangebote](https://www.zh.ch/de/bildung/schulen/volksschule/volksschule-ergaenzende-unterrichtsangebote.html).
+
+## Allgemeine KI als Ersatz
+
+- **Jugendliche:** Laut JAMES-Studie 2026 informieren sich 66 % der 12- bis 19-Jährigen regelmässig mit KI (2024: 22 %). Bei den 12- bis 13-Jährigen nutzte 2024 rund die Hälfte KI-Tools, schulische Zwecke überwiegen.
+- **Haushalte:** 35 % haben ein KI-Abo (2024: 12 %).
+- **Primarschulalter:** Für die Schweiz gibt es noch keine Zahlen. Die MIKE-Studie (6 bis 13 Jahre) erscheint im Frühjahr 2027. In Deutschland nutzten 2024 laut KIM-Studie 81 % der 6- bis 13-Jährigen KI zu Hause nie für die Schule.
+- **Kanton Zürich:** Das Volksschulamt verzichtet auf starre Regeln und führt keine Liste zugelassener Tools. In der Primarschule sei eine Regelung erst in der 5./6. Klasse nötig. Die Fachstelle beobachtet, dass Schulen oft einfach Verbote aussprechen.
+- Einordnung: Bei Primarschulkindern ist allgemeine KI heute noch kein verbreiteter Ersatz, bei ihren Eltern und ab der Oberstufe sehr wohl. Die Entwicklung ist schnell.
+
+Quellen: [Kanton Zürich, KI in der Volksschule](https://www.zh.ch/de/bildung/informationen-fuer-schulen/informationen-volksschule/volksschule-schulinfo-unterricht/kuenstliche-intelligenz.html), [Netzwoche zu JAMES 2026](https://www.netzwoche.ch/news/2026-11-19/zwei-drittel-der-jugendlichen-informieren-sich-regelmaessig-mithilfe-von-ki), [ZHAW JAMESfocus KI](https://www.zhaw.ch/de/medien/medienmitteilungen/detailansicht-medienmitteilung/event-news/kuenstliche-intelligenz-im-alltag-von-jugendlichen).
+
+## Andere Kantone
+
+| Kanton | Weg ins Gymnasium nach der 6. Klasse | Prüfung |
+|---|---|---|
+| Zürich | Langgymnasium | ja, 4'772 Geprüfte (2026) |
+| Graubünden | Untergymnasium | ja, 408 Geprüfte (2026) |
+| St.Gallen | Untergymnasium an einer Kantonsschule und einer Privatschule | ja, Zahl nicht gefunden |
+| Glarus | Kantonsschule | ja, Zahl nicht gefunden |
+| Luzern, Zug, Solothurn | Langzeitgymnasium bzw. Progymnasium | nein, prüfungsfrei |
+| Bern, Aargau, Thurgau, Schaffhausen, Basel-Stadt | kein Langgymnasium | entfällt |
+
+- Für Prüfungsvorbereitung nach der 6. Klasse ist Zürich der mit Abstand grösste Markt.
+- Für eine allgemeine Lernhilfe nach Lehrplan 21 ist die Deutschschweiz der Markt. Die Kantone nutzen aber unterschiedliche Lehrmittel, eine Bindung an Zürcher Lehrmittel lässt sich nicht einfach übertragen.
+- Primarschülerzahlen der anderen Kantone liegen nur als Suchtreffer mit uneinheitlicher Abgrenzung vor (z. B. Aargau rund 45'000, St.Gallen rund 34'000) und sind noch nicht belastbar.
+
+Quellen: [Zielnote, Übersicht Kantone](https://zielnote.ch/schweiz/langgymnasium-kurzgymnasium), [Kanton Graubünden, Aufnahmeprüfungen 2026](https://www.gr.ch/DE/Medien/Mitteilungen/MMStaka/2026/Seiten/2026070701.aspx).
 
 ## Wie belastbar ist das
 
 | Stufe | Quellen |
 |---|---|
-| Direkt an der Originalseite gelesen | Kanton Zürich (zh.ch), Classtime, Lernlupe, Mindsteps (Preisseite), Educa Navigator (Classtime) |
-| Aus Suchtreffern und Drittquellen, noch zu prüfen | Stellwerk, Evulpo (Preise), Anton, Sofatutor, Schlaukopf, Schabi, Profax, Bettermarks, Gymi-Anbieter, KI-Tutoren |
+| Direkt an der Originalseite gelesen | Kanton Zürich (zh.ch), Classtime, Lernlupe, Mindsteps (Preisseite), Educa Navigator (Classtime, Evulpo, Anton), Evulpo (Familien- und Schulseite), LMVZ-Shop und Geschäftsbedingungen, GoGymi, ZAPready, Zielnote, Studypeak |
+| Aus Suchtreffern und Drittquellen, noch zu prüfen | Stellwerk, Anton (Preise in CHF), Sofatutor, Schlaukopf, Schabi, Profax, Bettermarks, KI-Tutoren, Nachhilfe-Preise, Studien zur KI-Nutzung, Schülerzahlen anderer Kantone |
 
-Die Preisseite von Evulpo und die Seite von Anton laden nur mit zusätzlichen Hosts und konnten auch in der erweiterten Umgebung nicht gelesen werden. Die Seite von Stellwerk war nicht erreichbar.
+Die Seite von Anton lädt nur mit zusätzlichen Hosts, die Seite von Stellwerk war nicht erreichbar. Die Nutzerzahlen von Evulpo widersprechen sich: über 50'000 Lernende laut eigener Website, über 500'000 registrierte Nutzer laut Educa.
 
 ### Offene Punkte
 
-- Preise und Funktionen von Evulpo und Anton an den Originalseiten prüfen. «Offen» in den Tabellen kann sich dabei in «ja» verwandeln.
+- Anton: Preise in CHF und Funktionen für Eltern an der Originalseite prüfen.
+- KI-Nutzung im Primarschulalter: MIKE-Studie im Frühjahr 2027 abwarten.
+- Rechtliche Abklärung, falls ein Angebot an die Zürcher Lehrmittel anknüpfen soll.
+- Schülerzahlen der anderen Deutschschweizer Kantone aus der BFS-Tabelle.
 - Wer im Kanton Zürich die Lernlupe-Lizenzen bezahlt (Gemeinde oder Kanton) und wie viele Zürcher Schulen sie nutzen.
 - Wie viele Kinder private Gymikurse besuchen: steht im Schlussbericht der Universität Zürich zur Evaluation der Übertrittsverfahren (Juli 2026).
-- Aktuelle Zahlen zu Nachhilfe-Ausgaben. Die neueste gefundene Studie ist von 2013 (21 % der Primarschüler mit Nachhilfe).
+- Aktuelle Zahlen zu Nachhilfe-Quote und -Ausgaben in der Primarstufe. Die neueste gefundene Studie ist von 2013 (21 % der Primarschüler mit Nachhilfe); eine neuere existiert nach heutigem Stand nicht.
 - Wie stark Classtime in Zürcher Primarschulen tatsächlich genutzt wird (die Referenzen betreffen vor allem die Sekundarstufe).
 
 ### Nächste Schritte
