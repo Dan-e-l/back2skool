@@ -21,55 +21,26 @@ Die [Marktanalyse](marktanalyse.md) beruht auf Webseiten, Statistiken und Berich
 
 ## Die Annahmen, die geprüft werden
 
-Jede Annahme stammt aus der Marktanalyse. In Spalte «Frage» steht, wo sie im Fragebogen (A) oder im Gespräch (B) vorkommt.
+Jede Annahme stammt aus der Marktanalyse. In Spalte «Frage» steht, wo sie im Fragebogen (Nummer) oder im Gespräch (B) vorkommt.
 
 | Nr. | Annahme aus der Marktanalyse | Warum sie wichtig ist | Frage |
 |---|---|---|---|
-| H1 | Lernlupe ist im Kanton Zürich empfohlen, aber freiwillig. Viele Schulen nutzen sie nicht oder nur am Rand. | Zeigt, wie stark Schulen den Lernstand digital erfassen. | A3, B3 |
-| H2 | Eltern kennen bestehende Hilfen oft nicht, zum Beispiel die digitalen Übungsteile zu den Zürcher Lehrmitteln für CHF 6.80 bis 9.80 pro Jahr. | Wenn das stimmt, ist ein Wegweiser wertvoller als ein neues Tool. | A5, B4 |
-| H3 | Eltern greifen zu Angeboten ohne Lehrplan-21-Bezug (Anton, Sofatutor, Schlaukopf). | Zeigt, ob der fehlende Lehrplan-Bezug in der Praxis ein Problem ist. | A5, B4 |
+| H1 | Lernlupe ist im Kanton Zürich empfohlen, aber freiwillig. Viele Schulen nutzen sie nicht oder nur am Rand. | Zeigt, wie stark Schulen den Lernstand digital erfassen. | 3, B3 |
+| H2 | Eltern kennen bestehende Hilfen oft nicht, zum Beispiel die digitalen Übungsteile zu den Zürcher Lehrmitteln für CHF 6.80 bis 9.80 pro Jahr. | Wenn das stimmt, ist ein Wegweiser wertvoller als ein neues Tool. | 5, B4 |
+| H3 | Eltern greifen zu Angeboten ohne Lehrplan-21-Bezug (Anton, Sofatutor, Schlaukopf). | Zeigt, ob der fehlende Lehrplan-Bezug in der Praxis ein Problem ist. | 5, B4 |
 | H4 | Lehrpersonen wollen Eltern nicht direkt Einblick in den Lernstand geben, oder nur begrenzt. | Ein Eltern-Dashboard ist eine geplante Stärke. Wenn Lehrpersonen dagegen sind, wird es schwierig. | B5 |
-| H5 | Knapp ein Drittel einer 6. Klasse macht die Gymiprüfung (kantonal rund 29 %), und viele besuchen zusätzlich private Kurse. | Bestätigt oder korrigiert die Zahlen zur Gymivorbereitung. | A4, B6 |
+| H5 | Knapp ein Drittel einer 6. Klasse macht die Gymiprüfung (kantonal rund 29 %), und viele besuchen zusätzlich private Kurse. | Bestätigt oder korrigiert die Zahlen zur Gymivorbereitung. | 4, B6 |
 | H6 | Die Vorleistungsnote (Zeugnisnote 6. Klasse, zählt zur Hälfte) wird zu Hause kaum gezielt geübt. Die Online-Trainer konzentrieren sich auf die Prüfung. | Das ist die verbleibende Lücke beim Übertritt. | B6 |
-| H7 | Kinder in der Mittelstufe nutzen ChatGPT oder ähnliche KI bereits für Hausaufgaben, obwohl die Dienste erst ab 13 zugelassen sind. | Bestimmt, ob ein KI-Tutor für Kinder gebraucht wird oder ob die allgemeine KI das schon abdeckt. | A6, B7 |
-| H8 | Mit Tagesschule und Aufgabenstunde werden Hausaufgaben zunehmend in der Schule erledigt. Der Bedarf zu Hause sinkt. | Beeinflusst, wie gross der Markt für Lernhilfe zu Hause ist. | A2, B8 |
-| H9 | Nachhilfe durch Personen ist in der Mittelstufe verbreitet und kostet CHF 30 bis 120 pro Stunde. | Das ist der Vergleichspreis für eine digitale Lernhilfe. | A4, B8 |
+| H7 | Kinder in der Mittelstufe nutzen ChatGPT oder ähnliche KI bereits für Hausaufgaben, obwohl die Dienste erst ab 13 zugelassen sind. | Bestimmt, ob ein KI-Tutor für Kinder gebraucht wird oder ob die allgemeine KI das schon abdeckt. | 6, B7 |
+| H8 | Mit Tagesschule und Aufgabenstunde werden Hausaufgaben zunehmend in der Schule erledigt. Der Bedarf zu Hause sinkt. | Beeinflusst, wie gross der Markt für Lernhilfe zu Hause ist. | 2, B8 |
+| H9 | Nachhilfe durch Personen ist in der Mittelstufe verbreitet und kostet CHF 30 bis 120 pro Stunde. | Das ist der Vergleichspreis für eine digitale Lernhilfe. | 4, B8 |
 | H10 | Eine Lehrperson würde ein gutes Angebot für zu Hause den Eltern empfehlen, sofern Datenschutz und Lehrplan stimmen. | Empfehlungen der Lehrperson sind der günstigste Weg zu Eltern. | B9 |
 
 ## A. Fragebogen (vor dem Gespräch ausfüllen)
 
-Zum Verschicken: [Fragebogen als Word-Datei](fragebogen-lehrperson-mittelstufe.docx) (Du-Form, mit kurzem Begleittext und einer zusätzlichen offenen Frage am Schluss).
+Die Fragen stehen am Anfang des Projektdokuments, damit die Lehrperson danach gleich den aktuellen Stand lesen kann: [README, Teil 1](../README.md#teil-1-fragen-an-lehrpersonen-der-mittelstufe). Zum Verschicken gibt es sie als [Word-Datei](fragebogen-lehrperson-mittelstufe.docx).
 
-Bitte kurz beantworten. Stichworte genügen. Falls eine Frage nicht passt, einfach «weiss nicht» schreiben.
-
-**A1. Klasse**
-- Stufe (4., 5., 6. Klasse oder Mehrjahrgang):
-- Anzahl Kinder in der Klasse:
-- Gemeinde-Typ (Stadt, Agglomeration, Land):
-
-**A2. Hausaufgaben und Betreuung**
-- Wie viele Minuten Hausaufgaben pro Tag geben Sie ungefähr?
-- Gibt es an Ihrer Schule eine Aufgabenstunde oder Tagesschule? ☐ ja ☐ nein
-- Wie viele Kinder Ihrer Klasse erledigen die Aufgaben grösstenteils in der Schule? ca. ___ von ___
-
-**A3. Digitale Hilfen in der Schule** (ankreuzen, was Sie nutzen)
-- ☐ Lernlupe ☐ Mindsteps ☐ Classtime ☐ Digitale Teile der Zürcher Lehrmittel («Mathematik Primarstufe», «Deutsch Eins–Sechs») ☐ Anton ☐ Andere: ___
-- Wer hat entschieden, dass diese genutzt werden? ☐ ich selbst ☐ Schulleitung ☐ Gemeinde/Schulpflege
-- Haben Eltern Zugang zu diesen Werkzeugen? ☐ ja ☐ nein ☐ teilweise
-
-**A4. Nachhilfe und Gymi** (Schätzung genügt)
-- Wie viele Kinder Ihrer Klasse haben private Nachhilfe? ca. ___
-- (Nur 6. Klasse) Wie viele melden sich für die Gymiprüfung an? ca. ___
-- Davon in einem privaten Vorbereitungskurs oder mit einem Online-Trainer? ca. ___
-
-**A5. Was Eltern fragen**
-- Wie oft fragen Eltern nach Übungsmaterial für zu Hause? ☐ fast nie ☐ einige Male pro Jahr ☐ monatlich ☐ häufiger
-- Welche Angebote empfehlen Sie dann?
-- Welche Angebote nutzen Eltern, von denen Sie wissen?
-
-**A6. Künstliche Intelligenz**
-- Wissen Sie von Kindern Ihrer Klasse, die ChatGPT oder ähnliche KI nutzen? ☐ nein ☐ einzelne ☐ viele ☐ weiss nicht
-- Gibt es an Ihrer Schule Regeln dazu? ☐ ja ☐ nein ☐ in Arbeit
+Nummerierung im Fragebogen und Bezug zu den Annahmen: 1 = Klasse, 2 = Hausaufgaben (H8), 3 = digitale Hilfen (H1), 4 = Nachhilfe und Gymi (H5, H9), 5 = was Eltern fragen (H2, H3), 6 = KI (H7), 7 = offene Probleme.
 
 ## B. Gesprächsleitfaden
 
@@ -92,7 +63,7 @@ Jedes neu genannte Problem nachher als eigene Problemstellung (P-01, P-02 …) i
 
 ### B3. Digitale Hilfen in der Schule (H1)
 
-- Sie haben im Fragebogen [Antwort A3] angekreuzt. Wofür setzen Sie diese konkret ein?
+- Sie haben im Fragebogen [Antwort 3.1] angekreuzt. Wofür setzen Sie diese konkret ein?
   - (Was funktioniert gut, was nervt?)
 - Falls Lernlupe nicht genutzt wird: Warum nicht? (Kosten, Aufwand, kein Mehrwert, nicht bekannt?)
 - Wofür nutzen Sie Classtime, falls vorhanden? Würden Sie es vermissen?
