@@ -105,7 +105,7 @@ Legende: **ja** = belegt · **teils** = eingeschränkt oder widersprüchliche Qu
 
 | Anbieter | Stufe | Wer kauft | Preis | KI | Bemerkung |
 |---|---|---|---|---|---|
-| Zielnote, GoGymi, ZAPready, Studypeak | 6. Kl. | Eltern | CHF 47–390 | teils (Aufsatz-Bewertung bei Zielnote) | Online-Training mit Prüfungsaufgaben |
+| Zielnote, GoGymi, ZAPready, Studypeak | 5.–6. Kl. | Eltern, bei GoGymi auch Schulen | CHF 47–390 | ja (KI-Tutor und Aufsatzkorrektur bei GoGymi und ZAPready) | Online-Training, Details in der [Vertiefung](uebertrittsbegleiter.md) |
 | Kurse vor Ort (Lerninstitute) | 4.–6. Kl. | Eltern | CHF 1'900–3'700 pro Kurs | nein | z. B. Gymivorbereitung Zürich, Durchblick, fit4school |
 | Vorbereitungskurse der Volksschule | 6. Kl. | gratis | gratis | nein | laut Evaluation der Universität Zürich regelmässiger genutzt als private |
 
@@ -127,9 +127,9 @@ Zwischen der Schullizenz für CHF 30 und dem Gymikurs für CHF 3'000 liegt der F
 ## Wo Lücken sind
 
 - **1. und 2. Klasse nach Lehrplan 21.** Für die Jüngsten gibt es mit Lehrplan-Bezug nur lehrmittelgebundene Trainings der Verlage. Evulpo, Lernlupe und Mindsteps beginnen alle in der 3. Klasse.
-- **Eltern als Zielgruppe.** Bei keinem Anbieter fand sich ein belegtes Eltern-Dashboard. Die Schul-Systeme und Classtime halten Eltern aussen vor.
+- **Eltern als Zielgruppe.** Ausserhalb der Gymivorbereitung fand sich bei keinem Anbieter ein belegtes Eltern-Dashboard. Die Schul-Systeme und Classtime halten Eltern aussen vor.
 - **KI-Tutor für unter 13-Jährige.** ChatGPT und Gemini sind erst ab 13 zugelassen, Khanmigo ist für Familien nur in den USA buchbar. Mit Lehrplan-Bezug bleiben Evulpo und tutor.new.
-- **Übertritt als Gesamtpaket.** Die Online-Gymitrainer üben Prüfungsaufgaben in der 6. Klasse. Ein Angebot, das ab der 4. oder 5. Klasse Lücken findet und bis zur Prüfung begleitet, fand sich nicht. Ab 2027 gelten neue Prüfungsanforderungen, alle Anbieter müssen Inhalte anpassen.
+- **Übertritt als Gesamtpaket.** Nachtrag: Diese Lücke ist weitgehend geschlossen. GoGymi, ZAPready und Zielnote bieten bereits KI-Hilfe, Spielelemente und Elternberichte, siehe [Vertiefung Übertritts-Begleiter](uebertrittsbegleiter.md). Die Änderungen der Prüfungsanforderungen ab 2027 sind laut Bildungsrat geringfügig.
 
 ## Wer soll bezahlen? Erste Einschätzung
 
@@ -145,7 +145,7 @@ Zwischen der Schullizenz für CHF 30 und dem Gymikurs für CHF 3'000 liegt der F
 
 **Zum Komplettangebot:** Alle Fächer für sechs Schuljahre sind für ein Side-Project sehr viel Inhalt. Die Analyse spricht dafür, mit einem schmalen Keil zu testen. Zwei Kandidaten:
 
-- **Übertritts-Begleiter 5./6. Klasse** (Mathematik und Deutsch, mit Eltern-Sicht und KI-Erklärungen). Vorteil: klare Zahlungsbereitschaft, fester Termin, rund 4'800 Kinder pro Jahr allein fürs Langgymnasium. Nachteil: mindestens vier Online-Anbieter sind schon da, plus ein KI-Angebot, das nicht identifiziert werden konnte.
+- **Übertritts-Begleiter 5./6. Klasse** (Mathematik und Deutsch, mit Eltern-Sicht und KI-Erklärungen). Vorteil: klare Zahlungsbereitschaft, fester Termin, rund 4'800 Kinder pro Jahr allein fürs Langgymnasium. Nachteil: mindestens vier Online-Anbieter sind schon da. Nachtrag: Die [Vertiefung](uebertrittsbegleiter.md) zeigt, dass sie die geplanten Merkmale bereits abdecken.
 - **Lehrplan-21-Üben für die 1. bis 3. Klasse** mit Spielelementen und Eltern-Sicht. Vorteil: kaum Konkurrenz mit Lehrplan-Bezug. Nachteil: Die Zahlungsbereitschaft ist nicht belegt und Anton ist gratis.
 
 ## Risiken
